@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="bg-home">
+
+    <main class="iphone-container">
+        <div id="menuOverlay" class="menu-overlay"></div>
+
+        <nav id="sideMenu" class="side-menu">
+            <div class="menu-content">
+                <div class="menu-item">
+                    <img src="assets/nav/account.png" alt="Perfil">
+                    <span>Meu perfil</span>
+                </div>
+                <div class="menu-item">
+                    <img src="assets/nav/calendar.png" alt="Calendário">
+                    <span>Calendário</span>
+                </div>
+                <div class="menu-item">
+                    <img src="assets/nav/settings.png" alt="Configurações">
+                    <span>Configurações</span>
+                </div>
+                <div class="menu-item">
+                    <img src="assets/nav/bar_chart.png" alt="Produtividade">
+                    <span>Produtividade</span>
+                </div>
+                <div class="menu-item">
+                    <img src="assets/nav/delete.png" alt="Lixeira">
+                    <span>Lixeira</span>
+                </div>
+
+                <div class="menu-item logout-item" id="closeMenuBtn">
+                    <img src="assets/nav/close.png" alt="Fechar">
+                    <span>Sair</span>
+                </div>
+            </div>
+        </nav>
+
+        <header class="top-bar">
+            <img src="assets/menu.png" alt="Menu" class="icon-menu" id="openMenu">
+            
+            <a href="login.html" class="logo-link">
+                <img src="assets/todolist_logo2.png" alt="Logo" class="home-logo">
+            </a>
+
+            <img src="assets/notifications.png" alt="Notificações" class="icon-notif">
+        </header>
+
+        <section class="welcome-section">
+            <h1 class="user-greeting">Olá, <span id="userName">Usuário</span></h1>
+            <p class="current-date" id="displayDate"></p>
+        </section>
+
+        <section class="main-card">
+            <h2 class="list-title">Minhas Tarefas</h2>
+
+            <div class="add-task-container">
+                <input type="text" placeholder="Qual a Tarefinha de Hoje?" class="task-input">
+                <button class="btn-add-task">Adicionar Nova Tarefa</button>
+            </div>
+
+            <ul class="task-list" id="taskList"></ul>
+        </section>
+    </main>
+    
+    <script src="js/script.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

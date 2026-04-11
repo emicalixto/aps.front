@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <main class="login-container">
+        
+        <div id="loginOverlay" class="login-overlay"></div>
+
+        <header class="logo-wrapper">
+            <img src="assets/todolist_logo.png" alt="Logo" class="main-logo">
+        </header>
+
+        <div id="loginPanel" class="login-panel">
+            <div class="input-group">
+                <input type="text" id="loginName" placeholder="Nome" class="field-btn">
+                <input type="email" id="loginEmail" placeholder="E-mail" class="field-btn">
+                <input type="password" id="loginPass" placeholder="Senha" class="field-btn">
+            </div>
+            <button class="btn-entrar" id="entrarBtn">Entrar</button>
+        </div>
+
+        <footer class="button-group">
+            <button class="btn-login" id="openLoginBtn">Login</button>
+            <button class="btn-register" onclick="window.location.href='register.html'">Cadastre-se</button>
+        </footer>
+
+    </main>
+
+    <script src="js/login.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
